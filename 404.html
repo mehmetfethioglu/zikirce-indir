@@ -3,23 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Akarworks Uygulama Merkezi — Yönlendiriliyor</title>
+  <title>Akarworks Uygulama Merkezi'ne Yönlendiriliyor</title>
+  <meta http-equiv="refresh" content="0; url=https://mehmetfethioglu.github.io/akarworks/zikirce/">
   <script>
     (function () {
-      var slugs = ["zikirce", "kasif", "hasibu", "cuhela", "kilerce", "tahrir", "cuedeck", "zamera"];
+      var slugs = ['zikirce', 'kasif', 'hasibu', 'cuhela', 'kilerce', 'tahrir', 'cuedeck', 'zamera'];
       var path = (window.location.pathname || '').toLowerCase();
-      var base = '/zikirce-indir/';
+      var target = 'zikirce';
       for (var i = 0; i < slugs.length; i++) {
         if (path.indexOf('/' + slugs[i]) !== -1) {
-          window.location.replace(base + slugs[i] + '/' + window.location.search);
-          return;
+          target = slugs[i];
+          break;
         }
       }
-      window.location.replace(base + window.location.search);
+      window.location.replace('https://mehmetfethioglu.github.io/akarworks/' + target + '/' + window.location.search);
     })();
   </script>
 </head>
 <body style="background:#07150f;color:#f7f1e5;font-family:sans-serif;text-align:center;padding-top:15%;margin:0;">
-  <p>Akarworks Uygulama Merkezi'ne yönlendiriliyorsunuz... <a href="https://mehmetfethioglu.github.io/zikirce-indir/" style="color:#d4af37;">Ana Sayfaya Git</a></p>
+  <p>Yönlendiriliyorsunuz... <a href="https://mehmetfethioglu.github.io/akarworks/zikirce/" style="color:#f3d778;">Akarworks Uygulama Merkezi</a></p>
 </body>
 </html>

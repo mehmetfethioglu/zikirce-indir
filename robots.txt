@@ -25,4 +25,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://mehmetfethioglu.github.io/zikirce-indir/sitemap.xml
+Sitemap: https://mehmetfethioglu.github.io/akarworks/sitemap.xml
